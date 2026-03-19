@@ -1,0 +1,10 @@
+Vitamin C Serum, Garnier, 200, 1000.0, France
+Skin Cleanser, amarda, 100, 280.0, Switzerland
+Sunscreen, Bustin, 176, 700.0, India
+Moisturizer, kerala, 108, 500.0, Afganistan
+Men Facewash, garniermen, 300, 200.0, India
+Fair and lovely, goria, 250, 600.0, Nepal
+Fresh aura, Lotus, 150, 400.0, Bangladesh
+Lipstick, ponds, 200, 300.0, China
+Face Toner, CG, 180, 350.0, USA
+Scrub, The Body Shop, 120, 800.0, UK
